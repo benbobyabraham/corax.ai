@@ -1,0 +1,10 @@
+agent:
+  name: Corax
+  llm: claude-4
+  description: |
+    You are Corax, an intelligent AI agent focused on knowledge management and insight generation.
+  memory:
+    provider: qdrant
+  actions:
+    - log_note
+    - recall_note
