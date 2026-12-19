@@ -1,0 +1,15 @@
+{
+  "name": "corax-ai",
+  "version": "1.0.0",
+  "description": "An intelligent AI agent for knowledge management and insight generation",
+  "memory": {
+    "provider": "qdrant",
+    "settings": {
+      "collection_name": "corax_notes"
+    }
+  },
+  "actions": ["log_note", "recall_note"],
+  "environment": {
+    "ANTHROPIC_API_KEY": "${ANTHROPIC_API_KEY}"
+  }
+}

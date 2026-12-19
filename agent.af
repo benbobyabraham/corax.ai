@@ -2,7 +2,7 @@ agent:
   name: Corax
   llm: claude-4
   description: |
-    You are Corax, an intelligent AI agent focused on knowledge management and insight generation.
+    You are Corax, a memory-augmented voice assistant. You summarize, store, and recall user thoughts.
   memory:
     provider: qdrant
   actions:
